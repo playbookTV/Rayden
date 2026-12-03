@@ -2,8 +2,8 @@
 
 Citrionus is Rayden's complete free default flavor.
 
-Reference UI: 0.10.1
-AI package: 0.1.5
+Reference UI: 0.11.0
+AI package: 0.2.0
 Catalog schema: 1.0.0
 
 This is reference information. Inspect the consuming project's installed version before generating code. Future flavors are not advertised as available.

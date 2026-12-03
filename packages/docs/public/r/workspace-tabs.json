@@ -16,15 +16,15 @@
     }
   ],
   "dependencies": [
-    "@raydenui/ui@0.10.1"
+    "@raydenui/ui@0.11.0"
   ],
   "meta": {
     "rayden": {
       "schemaVersion": "1.0.0",
       "flavor": "citrionus",
-      "uiVersion": "0.10.1",
-      "aiVersion": "0.1.5",
-      "registryVersion": "citrionus-0.10.1-pilot.1",
+      "uiVersion": "0.11.0",
+      "aiVersion": "0.2.0",
+      "registryVersion": "citrionus-0.11.0-pilot.1",
       "distribution": "package-backed",
       "status": "local-pilot",
       "components": [
