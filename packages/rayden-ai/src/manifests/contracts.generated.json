@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
   "flavor": "citrionus",
-  "uiVersion": "0.10.1",
-  "aiVersion": "0.1.5",
+  "uiVersion": "0.11.0",
+  "aiVersion": "0.2.0",
   "families": [
     {
       "name": "Button",
